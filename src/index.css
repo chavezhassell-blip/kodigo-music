@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #121212;
+  color: #fff;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 16px 24px;
+  background: #1db954;
+}
+
+.links {
+  display: flex;
+  gap: 16px;
+}
+
+.links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.links a.active {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.card {
+  background: #1e1e1e;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.cover {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.tag {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: .75rem;
+  background: #333;
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+.btn-delete {
+  display: block;
+  margin-top: 10px;
+  background: #c0392b;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 420px;
+  margin: 16px 0;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #222;
+  color: #fff;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #1db954;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.error {
+  color: #ff6b6b;
+}
+
+@media (max-width: 600px) {
+  .logo {
+    font-size: 1.1rem;
+  }
+
+  .form {
+    max-width: 100%;
+  }
+}
